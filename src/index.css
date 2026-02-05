@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; }
+
+
+
+:root{
+   scroll-behavior: smooth;
+}
+
+    .container{
+    max-width: 1450px;
+    margin: 0 auto;
+    
+}
+
+
+@theme {
+    --color-primary: #257B8E;
+    --color-primary-light : #EBF0F2;
+    --color-gryy: #F6F7F8;
+    --color-grey-text: #5C8690;
+    --font-nunito: "Nunito", sans-serif;
+    --font-poppins: "Poppins", sans-serif;
+}
+
+@utility grayTExt{
+    @apply text-grey-text text-sm font-medium
+}
+
+@utility grayTExt{
+    @apply text-grey-text font-medium
+}
+@utility btnPrimary{
+    @apply bg-primary text-white font-semibold py-2 px-6 rounded-md hover:bg-primary-light transition
+}
+@utility sectionTitle{
+    @apply text-3xl font-semibold mb-6
+}
